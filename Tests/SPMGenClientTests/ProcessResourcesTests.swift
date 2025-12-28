@@ -1,5 +1,5 @@
 import XCTest
-@testable import SPMGenClient
+@testable import spmgen_client
 
 final class ProcessResourcesStringTests: XCTestCase {
   func testMain() throws {
