@@ -2,6 +2,12 @@
 
 Code generator for Swift.
 
+
+> [!IMPORTANT]
+> _spmgen is a previous version of our new tool [capturecontext/package-resources-cli](https://github.com/capturecontext/package-resources-cli)_
+> 
+> - _`4.0.0` is not available, use package-resources-cli `1.0.0` instead_
+
 ## Installation
 
 ### Makefile
